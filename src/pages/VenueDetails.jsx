@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
-import { venues } from "../services/data";
+import { venues } from "../services/Data";
 import { useAuth } from "../context/AuthContext";
 
 export default function VenueDetails() {

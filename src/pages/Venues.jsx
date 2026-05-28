@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { useSearchParams } from "react-router-dom";
 import VenueCard from "../components/VenueCard";
 import SearchBar from "../components/SearchBar";
-import { venues } from "../services/data";
+import { venues } from "../services/Data";
 
 const TYPES = ["All", "Wedding", "Party", "Corporate", "Outdoor", "Birthday", "Reception"];
 const SORT_OPTIONS = ["Recommended", "Price: Low to High", "Price: High to Low", "Top Rated"];
